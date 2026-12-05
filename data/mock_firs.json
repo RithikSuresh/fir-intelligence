@@ -1,0 +1,52 @@
+[
+  {
+    "fir_id": "FIR-001",
+    "station": "Jamtara PS",
+    "text": "The complainant reported that he received a call from a person claiming to be a bank customer-care executive. The accused obtained his OTP and transferred Rs 45000 from his account. The incident occurred near Jamtara Railway Station."
+  },
+  {
+    "fir_id": "FIR-002",
+    "station": "Jamtara PS",
+    "text": "A victim was contacted by a caller pretending to be a bank representative. The caller requested an OTP and subsequently transferred Rs 32000 from the victim's account. The suspected accused used a fake customer-care identity."
+  },
+  {
+    "fir_id": "FIR-003",
+    "station": "Dhanbad PS",
+    "text": "The complainant received a fraudulent customer-care call. The caller impersonated a bank employee and obtained an OTP, resulting in an unauthorized transfer of Rs 58000. The victim is a bank account holder."
+  },
+  {
+    "fir_id": "FIR-004",
+    "station": "Delhi Cyber PS",
+    "text": "Rahul Kumar was identified as a suspect in an online banking fraud case. The accused allegedly impersonated customer-care staff and obtained OTP information from the victim."
+  },
+  {
+    "fir_id": "FIR-005",
+    "station": "Ranchi PS",
+    "text": "A motorcycle was stolen from outside a market during evening hours. CCTV footage showed two unknown persons using a duplicate key to steal the vehicle."
+  },
+  {
+    "fir_id": "FIR-006",
+    "station": "Ranchi PS",
+    "text": "The complainant reported theft of a motorcycle outside a shopping complex. The suspected offenders used a duplicate key and fled from the location."
+  },
+  {
+    "fir_id": "FIR-007",
+    "station": "Patna PS",
+    "text": "A mobile phone was snatched from a pedestrian by two persons riding a motorcycle. The incident occurred near the railway station."
+  },
+  {
+    "fir_id": "FIR-008",
+    "station": "Patna PS",
+    "text": "A pedestrian reported that two motorcycle-borne persons approached and snatched his mobile phone near the railway station."
+  },
+  {
+    "fir_id": "FIR-009",
+    "station": "Jamtara PS",
+    "text": "A bank customer reported losing Rs 67000 after receiving a fake customer-care call. The caller claimed to be a bank employee and asked for an OTP."
+  },
+  {
+    "fir_id": "FIR-010",
+    "station": "Dhanbad PS",
+    "text": "A motorcycle was stolen from a residential area at night. CCTV indicated that the offender used a duplicate key to gain access to the vehicle."
+  }
+]
